@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:25:11.116761+00:00",
+  "generated_at": "2026-11-29T15:11:01.487459+00:00",
   "hackathons": [
     {
       "title": "Kiroween 2026",
@@ -74,16 +74,26 @@
       "source": "Devpost"
     },
     {
-      "title": "AWS MSP AI Hackathon",
+      "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
-      "type": "Machine Learning/AI",
-      "url": "https://aws-agentic-msp.devpost.com/",
+      "type": "Beginner Friendly",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Intern Credit Operations & Automation (f/m/x)",
+      "org": "Enpal",
+      "location": "Berlin",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Produktspezialist:in (German-speaking)",
@@ -230,11 +240,47 @@
       "source": "Remotive"
     },
     {
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Principal Electrical Engineer",
+      "org": "Envipco",
+      "location": "Osnabr\u00fcck, Niedersachsen, Germany",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/envipco/principal-electrical-engineer-osnabruck-465467",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Principal Control Systems Engineer (f/m/d)",
       "org": "Focused",
       "location": "Darmstadt, DE",
       "type": "On-site",
       "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Solutions Architect (Transport)",
+      "org": "databricks",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-transport-london-404445",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+      "org": "databricks",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -264,6 +310,17 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-253177",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Manager Software Test Automation",
+      "org": "Veracyte",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
