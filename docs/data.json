@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:11:01.487459+00:00",
+  "generated_at": "2026-11-29T23:44:36.213303+00:00",
   "hackathons": [
     {
       "title": "Kiroween 2026",
@@ -85,11 +85,11 @@
   ],
   "internships": [
     {
-      "title": "Intern Credit Operations & Automation (f/m/x)",
-      "org": "Enpal",
+      "title": "Value Delivery Intern - Automations",
+      "org": "GeneralMind",
       "location": "Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "url": "https://www.arbeitnow.com/jobs/companies/generalmind/value-delivery-intern-automations-berlin-452945",
       "tag": "Internship",
       "source": "Arbeitnow"
     }
@@ -240,74 +240,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Principal Electrical Engineer",
-      "org": "Envipco",
-      "location": "Osnabr\u00fcck, Niedersachsen, Germany",
+      "title": "Business Automation & AI Manager (all genders)",
+      "org": "Foodji GmbH",
+      "location": "M\u00fcnchen, Bayern, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/envipco/principal-electrical-engineer-osnabruck-465467",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-437207",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Principal Control Systems Engineer (f/m/d)",
-      "org": "Focused",
-      "location": "Darmstadt, DE",
+      "title": "Process Automation Lead / AI Automation Manager (m/w/d)",
+      "org": "INDIE Solutions GmbH",
+      "location": "D\u00fcsseldorf",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
+      "url": "https://www.arbeitnow.com/jobs/companies/indie-solutions-gmbh/process-automation-lead-ai-automation-manager-dusseldorf-243320",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Solutions Architect (Transport)",
-      "org": "databricks",
+      "title": "Robotics Engineer",
+      "org": "prefix.dev GmbH",
+      "location": "Berlin",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/prefixdev-gmbh/robotics-engineer-berlin-190310",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Automatisierungsingenieur Pharma (gn) (gn)",
+      "org": "Vality One Recruitment GmbH",
+      "location": "Uelzen",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/automatisierungsingenieur-pharma-gn-gn-uelzen-241916",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Automatisierungstechniker / SPS-Programmierer (m/w/d)",
+      "org": "OEKOBIT GmbH",
+      "location": "F\u00f6hren",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/oekobit-gmbh/automatisierungstechniker-sps-programmierer-fohren-31439",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sales Specialist Test And Measurement Electrical Equipment",
+      "org": "MGL Precision Industries",
       "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-transport-london-404445",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-      "org": "databricks",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Regulatory & Certification Engineer, Hydrogen Energy",
-      "org": "Eh Energy",
-      "location": "Nyon",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/regulatory-certification-engineer-hydrogen-energy-nyon-192408",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior OT / SCADA & Automation Engineer (80\u2013100%)",
-      "org": "cross-ING AG",
-      "location": "Villigen, Aargau, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-ot-scada-automation-engineer-80-100-villigen-486352",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Controls Engineer",
-      "org": "AMF Bakery Systems B.V.",
-      "location": "Gorinchem, Zuid-Holland, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-253177",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mgl-precision-industries/sales-specialist-test-and-measurement-electrical-equipment-london-354113",
       "tag": "Job",
       "source": "Arbeitnow"
     },
