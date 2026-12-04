@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:23:07.540267+00:00",
+  "generated_at": "2026-12-04T09:30:48.176542+00:00",
   "hackathons": [
     {
       "title": "Kiroween 2026",
@@ -83,7 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Internship - AI Operations & Automation (m/f/d)",
+      "org": "Bliro",
+      "location": "Munich Office",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Full-Stack Developer",
@@ -221,56 +231,74 @@
       "source": "Remotive"
     },
     {
-      "title": "Freelance Copywriter",
-      "org": "Coalition Technologies ",
-      "location": "Worldwide",
-      "type": "freelance",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
-      "title": "Senior Robotics Engineer (m/f/d) Logistics Manipulation & Automation",
-      "org": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "title": "Mitarbeiter Application Engineering \u2013 Prototypenbau und Industrialisierung (m/w/d)",
+      "org": "Amphenol Sachsenkabel",
+      "location": "Gornsdorf",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-robotics-engineer-logistics-manipulation-automation-munich-bavaria-124534",
+      "url": "https://www.arbeitnow.com/jobs/companies/amphenol-sachsenkabel/mitarbeiter-application-engineering-prototypenbau-und-industrialisierung-gornsdorf-119257",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Project Manager (m/f/d)",
-      "org": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "title": "Senior Electrical Engineer - Pulsed Power Systems (f/m/d)",
+      "org": "Focused",
+      "location": "Darmstadt, DE",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-project-manager-munich-bavaria-401977",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Teamleiter Bauingenieurwesen (m/w/d)",
-      "org": "Iropartners",
-      "location": "Witten, Germany",
+      "title": "Senior Control Systems Engineer (f/m/d)",
+      "org": "Focused",
+      "location": "Darmstadt, DE",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/iropartners/teamleiter-bauingenieurwesen-witten-60276",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-control-systems-engineer-darmstadt-211744",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Sensor & Calibration Engineer  (f/m/d)",
-      "org": "FUTURAIL",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/futurail/sensor-calibration-engineer-munich-315047",
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
-      "org": "anthropic",
-      "location": "London",
+      "title": "Senior Manager, Upstream MSAT",
+      "org": "Summittherapeutics",
+      "location": "Oxford",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-engineer-beneficial-deployments-lab-automation-london-195597",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/senior-manager-upstream-msat-oxford-212683",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Director, Market Growth Strategy, Molecule to Market (Lab Automation)",
+      "org": "Dotmatics",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dotmatics/director-market-growth-strategy-molecule-to-market-lab-automation-151250",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lead Content Specialist Analytics & Automation",
+      "org": "tripadvisor",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/lead-content-specialist-analytics-automation-212052",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Robotics Manufacturing Software Engineer",
+      "org": "Dexory",
+      "location": "Wallingford",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/robotics-manufacturing-software-engineer-wallingford-126326",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -282,64 +310,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/flink/electrical-engineer-zurich-183794",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Automation & Instrumentation Engineer | Switzerland",
-      "org": "Cynlr",
-      "location": "Switzerland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cynlr/automation-instrumentation-engineer-switzerland-226515",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Solution Architect - Robotics & Automation | Switzerland",
-      "org": "Cynlr",
-      "location": "Switzerland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cynlr/solution-architect-robotics-automation-switzerland-288404",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Engineer",
-      "org": "Microagi",
-      "location": "Z\u00fcrich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/microagi/electrical-engineer-zurich-406259",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Precision Mechatronics Engineer",
-      "org": "Aim Solutions",
-      "location": "Headquarter",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/precision-mechatronics-engineer-eindhoven-221302",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "1207 - QA Automation",
-      "org": "GoFasti",
-      "location": "LATAM",
-      "type": [
-        "Contract"
-      ],
-      "url": "https://jobicy.com/jobs/165497-1207-qa-automation",
-      "tag": "Job",
-      "source": "Jobicy"
-    },
-    {
-      "title": "Commissioning Engineer, Renewables",
-      "org": "Aypa Power",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/165480-commissioning-engineer-renewables",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
