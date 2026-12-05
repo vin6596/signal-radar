@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-04T09:30:48.176542+00:00",
+  "generated_at": "2026-12-05T00:40:36.179496+00:00",
   "hackathons": [
-    {
-      "title": "Kiroween 2026",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly",
-      "url": "https://kiroween.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "org": "Devpost",
@@ -81,20 +72,28 @@
       "url": "https://relate.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
-    }
-  ],
-  "internships": [
+    },
     {
-      "title": "Internship - AI Operations & Automation (m/f/d)",
-      "org": "Bliro",
-      "location": "Munich Office",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
-      "tag": "Internship",
-      "source": "Arbeitnow"
+      "title": "Twilio Voice AI Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI",
+      "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
     }
   ],
+  "internships": [],
   "jobs": [
+    {
+      "title": "Freelance Copywriter",
+      "org": "Coalition Technologies ",
+      "location": "Worldwide",
+      "type": "freelance",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Full-Stack Developer",
       "org": "Fluence International, Inc.",
@@ -231,83 +230,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Mitarbeiter Application Engineering \u2013 Prototypenbau und Industrialisierung (m/w/d)",
-      "org": "Amphenol Sachsenkabel",
-      "location": "Gornsdorf",
+      "title": "Business Automation & AI Manager (all genders)",
+      "org": "Foodji GmbH",
+      "location": "M\u00fcnchen, Bayern, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/amphenol-sachsenkabel/mitarbeiter-application-engineering-prototypenbau-und-industrialisierung-gornsdorf-119257",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-225371",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Electrical Engineer - Pulsed Power Systems (f/m/d)",
-      "org": "Focused",
-      "location": "Darmstadt, DE",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Control Systems Engineer (f/m/d)",
-      "org": "Focused",
-      "location": "Darmstadt, DE",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-control-systems-engineer-darmstadt-211744",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Manager, Upstream MSAT",
-      "org": "Summittherapeutics",
+      "title": "Senior Quantum Field Engineer",
+      "org": "ionq",
       "location": "Oxford",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/senior-manager-upstream-msat-oxford-212683",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ionq/senior-quantum-field-engineer-oxford-5858",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Director, Market Growth Strategy, Molecule to Market (Lab Automation)",
-      "org": "Dotmatics",
-      "location": "Remote",
+      "title": "Lead AI Engineer - Agents & Automation",
+      "org": "Horizontradingsolutions",
+      "location": "Paris, Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dotmatics/director-market-growth-strategy-molecule-to-market-lab-automation-151250",
+      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Lead Content Specialist Analytics & Automation",
-      "org": "tripadvisor",
-      "location": "Remote",
+      "title": "Growth & Marketing Revenue Operations Manager \u2014 AI & Automation",
+      "org": "Horizontradingsolutions",
+      "location": "Paris, Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/lead-content-specialist-analytics-automation-212052",
+      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/growth-marketing-revenue-operations-manager-ai-automation-paris-paris-447074",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Robotics Manufacturing Software Engineer",
-      "org": "Dexory",
-      "location": "Wallingford",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/robotics-manufacturing-software-engineer-wallingford-126326",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Engineer",
-      "org": "Flink",
+      "title": "Senior Test Automation Engineer - Playwright",
+      "org": "Coopers Group AG",
       "location": "Z\u00fcrich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/electrical-engineer-zurich-183794",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-118485",
       "tag": "Job",
       "source": "Arbeitnow"
     },
