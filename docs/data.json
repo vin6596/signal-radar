@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:40:36.179496+00:00",
+  "generated_at": "2026-12-05T15:16:10.357588+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -65,20 +65,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Relate by Neo4j Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases",
-      "url": "https://relate.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Twilio Voice AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Relate by Neo4j Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Databases",
+      "url": "https://relate.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -212,15 +212,6 @@
       "source": "Remotive"
     },
     {
-      "title": "Freelance Writer",
-      "org": "IAPWE",
-      "location": "Worldwide",
-      "type": "freelance",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
       "title": "Content Reviewer - United States",
       "org": "TELUS Digital",
       "location": "USA",
@@ -230,56 +221,101 @@
       "source": "Remotive"
     },
     {
-      "title": "Business Automation & AI Manager (all genders)",
-      "org": "Foodji GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "title": "Projektleiter / Fachplaner Geb\u00e4udeautomation (m/w/d)",
+      "org": "sic architekten gmbh",
+      "location": "Cologne",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-225371",
+      "url": "https://www.arbeitnow.com/jobs/companies/sic-architekten-gmbh/projektleiter-fachplaner-gebaudeautomation-cologne-449868",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Quantum Field Engineer",
-      "org": "ionq",
-      "location": "Oxford",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "org": "databricks",
+      "location": "Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ionq/senior-quantum-field-engineer-oxford-5858",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-414618",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Lead AI Engineer - Agents & Automation",
-      "org": "Horizontradingsolutions",
-      "location": "Paris, Paris",
+      "title": "HR AI and Automation Lead (All Genders)",
+      "org": "Skdse",
+      "location": "Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/hr-ai-and-automation-lead-all-genders-berlin-436357",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Growth & Marketing Revenue Operations Manager \u2014 AI & Automation",
-      "org": "Horizontradingsolutions",
-      "location": "Paris, Paris",
+      "title": "Projektingenieur Verfahrenstechnik (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/growth-marketing-revenue-operations-manager-ai-automation-paris-paris-447074",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektingenieur-verfahrenstechnik-munich-387605",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Test Automation Engineer - Playwright",
-      "org": "Coopers Group AG",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-103924",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Specialist Solutions Architect (AI/ML)",
+      "org": "databricks",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-specialist-solutions-architect-ai-ml-london-76100",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sr. Solutions Architect France",
+      "org": "databricks",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-solutions-architect-france-paris-349352",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Solutions Architect Greenfield Enterprise France",
+      "org": "databricks",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-greenfield-enterprise-france-paris-429228",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "org": "databricks",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-64566",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Solutions Architect",
+      "org": "databricks",
       "location": "Z\u00fcrich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
+      "url": "https://www.arbeitnow.ch/jobs/companies/databricks/solutions-architect-zurich-257088",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "org": "databricks",
+      "location": "Amsterdam",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-118485",
+      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-amsterdam-228633",
       "tag": "Job",
       "source": "Arbeitnow"
     },
