@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:57:39.567003+00:00",
+  "generated_at": "2026-12-07T18:36:49.425892+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -85,6 +85,15 @@
   ],
   "internships": [],
   "jobs": [
+    {
+      "title": "US Remote Patient Care Advocate (Customer Service)",
+      "org": "VXI Global Solutions",
+      "location": "USA",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Freelance Writer",
       "org": "IAPWE",
@@ -203,20 +212,38 @@
       "source": "Remotive"
     },
     {
-      "title": "Tier III Service Desk Engineer",
-      "org": "Unio Digital",
-      "location": "Worldwide",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "title": "Growth Engineer \u2013 Outbound & Data Automation (m/w/d)",
+      "org": "eFLY Marketplace Services GmbH",
+      "location": "Stuttgart",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-205420",
       "tag": "Job",
-      "source": "Remotive"
+      "source": "Arbeitnow"
     },
     {
-      "title": "Senior Consultant, Technical Advisory - Electrical T&D Expert",
-      "org": "Baringa",
-      "location": "London",
+      "title": "Process Engineer - Injection Molding (m/f/d)",
+      "org": "One Mobility",
+      "location": "Masevaux-Niederbruck , Grand-Est, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/senior-consultant-technical-advisory-electrical-td-expert-london-94625",
+      "url": "https://www.arbeitnow.fr/jobs/companies/one-mobility/process-engineer-injection-molding-masevaux-niederbruck-38635",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "EV Field Service Engineer (North of France)",
+      "org": "Sungrow Europe - Welcome traveler!",
+      "location": "France - remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sungrow-europe-welcome-traveler/remote-ev-field-service-engineer-north-of-france-114023",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Mechanical Engineer",
+      "org": "Essemtec AG - Offene Stellen",
+      "location": "Aesch LU",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/essemtec-ag-offene-stellen/mechanical-engineer-aesch-lu-400585",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -239,31 +266,15 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Solutions Architect",
-      "org": "databricks",
-      "location": "Z\u00fcrich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/databricks/solutions-architect-zurich-257088",
+      "title": "Senior Commissioning Engineer",
+      "org": "Cologix, Inc.",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/167914-senior-commissioning-engineer",
       "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Automation Engineer",
-      "org": "Schubergphilis",
-      "location": "Schiphol-Rijk",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/automation-engineer-schiphol-rijk-90397",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "org": "databricks",
-      "location": "Amsterdam",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-amsterdam-228633",
-      "tag": "Job",
-      "source": "Arbeitnow"
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
