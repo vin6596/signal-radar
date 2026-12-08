@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:36:49.425892+00:00",
+  "generated_at": "2026-12-08T17:44:37.859231+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -7,6 +7,15 @@
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://codegeist2026.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Open Agentic Web Challenge",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI",
+      "url": "https://cognizant-agenticweb.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -29,24 +38,6 @@
       "source": "Devpost"
     },
     {
-      "title": "Deck the Pixels",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Design",
-      "url": "https://deckthepixels.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Open Agentic Web Challenge",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Machine Learning/AI",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "org": "Devpost",
       "location": "Online",
@@ -61,6 +52,15 @@
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Lifehacks",
+      "url": "https://ugreenhackathon.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -85,6 +85,15 @@
   ],
   "internships": [],
   "jobs": [
+    {
+      "title": "Tier III Service Desk Engineer",
+      "org": "Unio Digital",
+      "location": "Worldwide",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "US Remote Patient Care Advocate (Customer Service)",
       "org": "VXI Global Solutions",
@@ -212,67 +221,87 @@
       "source": "Remotive"
     },
     {
-      "title": "Growth Engineer \u2013 Outbound & Data Automation (m/w/d)",
-      "org": "eFLY Marketplace Services GmbH",
-      "location": "Stuttgart",
+      "title": "ME-Experte f\u00fcr Batteriesysteme (m/w/x)",
+      "org": "Guldberg GmbH",
+      "location": "Gauting",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-205420",
+      "url": "https://www.arbeitnow.com/jobs/companies/guldberg-gmbh/me-experte-fur-batteriesysteme-gauting-285700",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Process Engineer - Injection Molding (m/f/d)",
-      "org": "One Mobility",
-      "location": "Masevaux-Niederbruck , Grand-Est, France",
+      "title": "Senior Marketing Manager B2B (m/w/d) (Automation und Growth Marketing)",
+      "org": "Windhoff Group",
+      "location": "Gescher",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/one-mobility/process-engineer-injection-molding-masevaux-niederbruck-38635",
+      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-marketing-manager-b2b-automation-und-growth-marketing-gescher-398303",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "EV Field Service Engineer (North of France)",
-      "org": "Sungrow Europe - Welcome traveler!",
-      "location": "France - remote",
+      "title": "Werkstudent (w/m/d) - im Bereich Elektro-, Automations- und Leittechnik",
+      "org": "ARCUS Planung + Beratung Bauplanungsgesellschaft mbH",
+      "location": "Berlin, Berlin, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sungrow-europe-welcome-traveler/remote-ev-field-service-engineer-north-of-france-114023",
+      "url": "https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-im-bereich-elektro-automations-und-leittechnik-berlin-415665",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Mechanical Engineer",
-      "org": "Essemtec AG - Offene Stellen",
-      "location": "Aesch LU",
+      "title": "Technical Project Manager \u2013 Renewable Energy (Heat Pumps & Cooling, PV, BESS & EV Charging)",
+      "org": "enshift AG",
+      "location": "D\u00fcsseldorf",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/essemtec-ag-offene-stellen/mechanical-engineer-aesch-lu-400585",
+      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "OT Applications Engineer",
-      "org": "FlexBase Service AG",
-      "location": "Laufenburg",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/ot-applications-engineer-laufenburg-138343",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-138099",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Electrical Power Engineer  (w/m/d)",
-      "org": "FlexBase Service AG",
-      "location": "Laufenburg",
+      "title": "Electrical Systems Engineer \u2013 Maritime / USV",
+      "org": "Uforce",
+      "location": "United Kingdom",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/electrical-power-engineer-laufenburg-23887",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/electrical-systems-engineer-maritime-usv-united-kingdom-88880",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Commissioning Engineer",
-      "org": "Cologix, Inc.",
+      "title": "Aircraft Maintenance Engineer EASA B1 (Fran\u00e7ais/Deutsche)",
+      "org": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aircraft-maintenance-engineer-easa-b1-francais-deutsche-basel-238786",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Metro Field Engineer",
+      "org": "ChargePoint",
       "location": "USA",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/167914-senior-commissioning-engineer",
+      "url": "https://jobicy.com/jobs/168090-metro-field-engineer",
+      "tag": "Job",
+      "source": "Jobicy"
+    },
+    {
+      "title": "QA Automation & DevOps Specialist",
+      "org": "Foundry for Good",
+      "location": "Philippines",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
       "tag": "Job",
       "source": "Jobicy"
     },
