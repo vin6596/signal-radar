@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:18:16.052557+00:00",
+  "generated_at": "2026-12-09T20:03:20.987051+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -29,20 +29,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases",
-      "url": "https://cloud9.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Twilio Voice AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Databases",
+      "url": "https://cloud9.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -83,7 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Internship: Lab automation for test and measurement",
+      "org": "Swiss Photonic Integration Center (Swiss PIC)",
+      "location": "Villigen",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/internship-lab-automation-for-test-and-measurement-villigen-465626",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Tier III Service Desk Engineer",
@@ -167,15 +177,6 @@
       "source": "Remotive"
     },
     {
-      "title": "Content Creator - YouTube",
-      "org": "Metics Media",
-      "location": "USA, Canada",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
       "title": "Remote Office Assistant",
       "org": "Coalition Technologies ",
       "location": "Worldwide",
@@ -212,47 +213,83 @@
       "source": "Remotive"
     },
     {
-      "title": "Inside Sales Contractor",
-      "org": "Credit Wellness, LLC",
-      "location": "Worldwide",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
-      "title": "Product Manager (m/f/d) Mobile Humanoid, Humanoid Robot & Physical AI",
-      "org": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "title": "Paul McClean Graduate Trainee Programme",
+      "org": "Financialtimes33",
+      "location": "Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/financialtimes33/paul-mcclean-graduate-trainee-programme-387232",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Field Deployment Technical Leader",
-      "org": "Outsight",
-      "location": "Paris",
+      "title": "Marketing Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/field-deployment-technical-leader-paris-448098",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-404241",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
+      "title": "AI Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-350507",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-339562",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Aircraft Maintenance Engineer EASA B1 (Fran\u00e7ais/Deutsche)",
-      "org": "OnTarget Communications",
-      "location": "Basel, Basel-Stadt, Switzerland",
+      "title": "Ecommerce Automation Engineer",
+      "org": "Suitsupply",
+      "location": "Amsterdam",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aircraft-maintenance-engineer-easa-b1-francais-deutsche-basel-238786",
+      "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/ecommerce-automation-engineer-amsterdam-382395",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Network Automation Engineer",
+      "org": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/network-automation-engineer-schiphol-rijk-65792",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Freelance Network Automation Engineer",
+      "org": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/freelance-network-automation-engineer-schiphol-rijk-71279",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Process Engineer HIB Studio (junior, medior, senior)",
+      "org": "Hegeman Bouw & Infra",
+      "location": "Amersfoort, Utrecht, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/process-engineer-hib-studio-junior-medior-senior-amersfoort-396010",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "PLC Software Engineer - The Netherlands",
+      "org": "HoSt Group Bioenergy Systems",
+      "location": "Hengelo, Overijssel, Netherlands",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/host-group-bioenergy-systems/plc-software-engineer-the-netherlands-hengelo-451687",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Finance AI & Automation Analyst",
+      "org": "bunq",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bunq/finance-ai-automation-analyst-amsterdam-389536",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -264,17 +301,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/electrical-engineering-manager-almelo-105436",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Metro Field Engineer",
-      "org": "ChargePoint",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/168090-metro-field-engineer",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
