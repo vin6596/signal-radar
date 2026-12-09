@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:44:37.859231+00:00",
+  "generated_at": "2026-12-09T03:18:16.052557+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -16,15 +16,6 @@
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Reddit\u2019s Game of the Day Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly",
-      "url": "https://redditgameofday2026.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Databases",
       "url": "https://relate.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "AR/VR",
+      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -221,56 +221,29 @@
       "source": "Remotive"
     },
     {
-      "title": "ME-Experte f\u00fcr Batteriesysteme (m/w/x)",
-      "org": "Guldberg GmbH",
-      "location": "Gauting",
+      "title": "Product Manager (m/f/d) Mobile Humanoid, Humanoid Robot & Physical AI",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/guldberg-gmbh/me-experte-fur-batteriesysteme-gauting-285700",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Marketing Manager B2B (m/w/d) (Automation und Growth Marketing)",
-      "org": "Windhoff Group",
-      "location": "Gescher",
+      "title": "Field Deployment Technical Leader",
+      "org": "Outsight",
+      "location": "Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-marketing-manager-b2b-automation-und-growth-marketing-gescher-398303",
+      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/field-deployment-technical-leader-paris-448098",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Werkstudent (w/m/d) - im Bereich Elektro-, Automations- und Leittechnik",
-      "org": "ARCUS Planung + Beratung Bauplanungsgesellschaft mbH",
-      "location": "Berlin, Berlin, Deutschland",
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-im-bereich-elektro-automations-und-leittechnik-berlin-415665",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Technical Project Manager \u2013 Renewable Energy (Heat Pumps & Cooling, PV, BESS & EV Charging)",
-      "org": "enshift AG",
-      "location": "D\u00fcsseldorf",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-138099",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Systems Engineer \u2013 Maritime / USV",
-      "org": "Uforce",
-      "location": "United Kingdom",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/electrical-systems-engineer-maritime-usv-united-kingdom-88880",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-350507",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -284,6 +257,15 @@
       "source": "Arbeitnow"
     },
     {
+      "title": "Electrical Engineering Manager",
+      "org": "Benchmark",
+      "location": "Almelo, Overijssel, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/electrical-engineering-manager-almelo-105436",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Metro Field Engineer",
       "org": "ChargePoint",
       "location": "USA",
@@ -291,17 +273,6 @@
         "Full-Time"
       ],
       "url": "https://jobicy.com/jobs/168090-metro-field-engineer",
-      "tag": "Job",
-      "source": "Jobicy"
-    },
-    {
-      "title": "QA Automation & DevOps Specialist",
-      "org": "Foundry for Good",
-      "location": "Philippines",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
       "tag": "Job",
       "source": "Jobicy"
     },
