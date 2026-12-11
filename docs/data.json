@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:01:16.632831+00:00",
+  "generated_at": "2026-12-11T22:56:32.151138+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -83,7 +83,28 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Lab Automation Internship",
+      "org": "Adaptyv",
+      "location": "Lausanne",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-internship-lausanne-228009",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Software Engineer, Internal Tools & AI Automation",
+      "org": "TRM Labs",
+      "location": "Brazil,  Canada,  USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "tag": "Internship",
+      "source": "Jobicy"
+    }
+  ],
   "jobs": [
     {
       "title": "Inside Sales Contractor",
@@ -194,15 +215,6 @@
       "source": "Remotive"
     },
     {
-      "title": "Customer Service Representative",
-      "org": "ShyftOff",
-      "location": "USA",
-      "type": "contract",
-      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
       "title": "Senior React Full-stack Developer",
       "org": "Lemon.io",
       "location": "LATAM, Europe, USA, Canada, APAC",
@@ -212,56 +224,110 @@
       "source": "Remotive"
     },
     {
-      "title": "Mechatronics Engineer \u2013 Tooling & Production Equipment",
-      "org": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
+      "title": "UAV Software and Controls Engineer",
+      "org": "Se3",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/mechatronics-engineer-tooling-production-equipment-paris-443048",
+      "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-software-and-controls-engineer-munich-345101",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Automation Engineer / Elektrotechniker Anlagenbau (100%) Nr. MW",
-      "org": "Excellent Go4",
-      "location": "Altdorf",
+      "title": "Projektingenieur Verfahrenstechnik (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/automation-engineer-elektrotechniker-anlagenbau-100-nr-mw-altdorf-188149",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektingenieur-verfahrenstechnik-munich-397989",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "SPS-Programmierer Automation & Anlagenbau (m/w/d) Nr. MW",
-      "org": "Excellent Go4",
-      "location": "Oberb\u00fcren",
+      "title": "Software- und Roboterprogrammierer im Sondermaschinenbau (m/w/d)",
+      "org": "MCW-Systemtechnik GmbH",
+      "location": "Wiesenfelden",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/sps-programmierer-automation-anlagenbau-nr-mw-oberburen-78185",
+      "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Projektleiter Automation / SPS & HMI (m/w/d), 100% (MW)",
-      "org": "Excellent Go4",
-      "location": "St. Gallen",
+      "title": "Growth Engineer \u2013 Outbound & Data Automation (m/w/d)",
+      "org": "eFLY Marketplace Services GmbH",
+      "location": "Stuttgart",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/projektleiter-automation-sps-hmi-100-mw-st-gallen-148112",
+      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-459488",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Leitung Automation 80\u2013100 % (m/w/d) (MW)",
-      "org": "Excellent Go4",
-      "location": "Aarau",
+      "title": "Senior Specialist Field Engineer - Networking",
+      "org": "Coreweave",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/leitung-automation-80-100-mw-aarau-470631",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweave/senior-specialist-field-engineer-networking-london-356126",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Automatiker / Elektroniker / Elektrotechniker",
-      "org": "Jarusel Consulting GmbH",
-      "location": "St. Gallen",
+      "title": "Software Engineer, Lab Automation",
+      "org": "Adaptyv",
+      "location": "Lausanne",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jarusel-consulting-gmbh/automatiker-elektroniker-elektrotechniker-st-gallen-271857",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-lab-automation-lausanne-287284",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lab Automation Engineer",
+      "org": "Adaptyv",
+      "location": "Lausanne",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-engineer-lausanne-149657",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
+      "org": "Adaptyv",
+      "location": "Lausanne",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Operational Technology Architect",
+      "org": "GradeMatch",
+      "location": "Rotterdam-Rijnmond, Zuid-Holland, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/operational-technology-architect-rotterdam-rijnmond-250823",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Automation Engineer",
+      "org": "GradeMatch",
+      "location": "Weert, Limburg, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/automation-engineer-weert-319611",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "PLC Software Engineer",
+      "org": "GradeMatch",
+      "location": "Helmond, Noord-Brabant, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/plc-software-engineer-helmond-407233",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lead Software Engineer PLC & Industry",
+      "org": "GradeMatch",
+      "location": "Helmond, Noord-Brabant, Nederland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/lead-software-engineer-plc-industry-helmond-260415",
       "tag": "Job",
       "source": "Arbeitnow"
     },
