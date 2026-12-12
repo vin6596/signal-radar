@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:56:32.151138+00:00",
+  "generated_at": "2026-12-12T21:40:28.767993+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -65,15 +65,6 @@
       "source": "Devpost"
     },
     {
-      "title": "Relate by Neo4j Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases",
-      "url": "https://relate.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Build with AI - PICO Space Program",
       "org": "Devpost",
       "location": "Online",
@@ -81,31 +72,28 @@
       "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
-    }
-  ],
-  "internships": [
-    {
-      "title": "Lab Automation Internship",
-      "org": "Adaptyv",
-      "location": "Lausanne",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-internship-lausanne-228009",
-      "tag": "Internship",
-      "source": "Arbeitnow"
     },
     {
-      "title": "Senior Software Engineer, Internal Tools & AI Automation",
-      "org": "TRM Labs",
-      "location": "Brazil,  Canada,  USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
-      "tag": "Internship",
-      "source": "Jobicy"
+      "title": "GenHacks",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Beginner Friendly",
+      "url": "https://genhacks-open.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
     }
   ],
+  "internships": [],
   "jobs": [
+    {
+      "title": "Customer Service Representative",
+      "org": "ShyftOff",
+      "location": "USA",
+      "type": "contract",
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Inside Sales Contractor",
       "org": "Credit Wellness, LLC",
@@ -197,15 +185,6 @@
       "source": "Remotive"
     },
     {
-      "title": "Remote Office Assistant",
-      "org": "Coalition Technologies ",
-      "location": "Worldwide",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
       "title": "Senior Data Engineer",
       "org": "Lemon.io",
       "location": "LATAM, Europe, USA, Canada, APAC",
@@ -215,121 +194,80 @@
       "source": "Remotive"
     },
     {
-      "title": "Senior React Full-stack Developer",
-      "org": "Lemon.io",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
-      "title": "UAV Software and Controls Engineer",
-      "org": "Se3",
+      "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
+      "org": "Munich Electrification",
       "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-software-and-controls-engineer-munich-345101",
+      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/hr-generalist-people-ops-automation-specialist-munich-216901",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Projektingenieur Verfahrenstechnik (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Munich",
+      "title": "Test Automation Engineer (f/m/d)",
+      "org": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektingenieur-verfahrenstechnik-munich-397989",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Software- und Roboterprogrammierer im Sondermaschinenbau (m/w/d)",
-      "org": "MCW-Systemtechnik GmbH",
-      "location": "Wiesenfelden",
+      "title": "Test Automation Engineer (f/m/d)",
+      "org": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Growth Engineer \u2013 Outbound & Data Automation (m/w/d)",
-      "org": "eFLY Marketplace Services GmbH",
-      "location": "Stuttgart",
+      "title": "QA Automation Engineer - BeReal",
+      "org": "BeReal",
+      "location": "Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-459488",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Specialist Field Engineer - Networking",
-      "org": "Coreweave",
-      "location": "London",
+      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+      "org": "Exotec",
+      "location": "Ajaccio, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweave/senior-specialist-field-engineer-networking-london-356126",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-200261",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Software Engineer, Lab Automation",
-      "org": "Adaptyv",
-      "location": "Lausanne",
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "org": "Exotec",
+      "location": "Lille, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-lab-automation-lausanne-287284",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-187692",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Lab Automation Engineer",
-      "org": "Adaptyv",
-      "location": "Lausanne",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-engineer-lausanne-149657",
+      "title": "Director, Digital Analytics, Experimentation, & Automation",
+      "org": "iFIT",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation",
       "tag": "Job",
-      "source": "Arbeitnow"
+      "source": "Jobicy"
     },
     {
-      "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
-      "org": "Adaptyv",
-      "location": "Lausanne",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
+      "title": "Test Automation Engineer",
+      "org": "Lingaro",
+      "location": "Poland",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/168619-test-automation-engineer",
       "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Operational Technology Architect",
-      "org": "GradeMatch",
-      "location": "Rotterdam-Rijnmond, Zuid-Holland, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/operational-technology-architect-rotterdam-rijnmond-250823",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Automation Engineer",
-      "org": "GradeMatch",
-      "location": "Weert, Limburg, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/automation-engineer-weert-319611",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "PLC Software Engineer",
-      "org": "GradeMatch",
-      "location": "Helmond, Noord-Brabant, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/plc-software-engineer-helmond-407233",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Software Engineer PLC & Industry",
-      "org": "GradeMatch",
-      "location": "Helmond, Noord-Brabant, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/lead-software-engineer-plc-industry-helmond-260415",
-      "tag": "Job",
-      "source": "Arbeitnow"
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
