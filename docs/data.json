@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:40:28.767993+00:00",
+  "generated_at": "2026-12-13T20:58:18.152010+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -47,15 +47,6 @@
       "source": "Devpost"
     },
     {
-      "title": "UGREEN Hackathon 2026 on AI NAS",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Lifehacks",
-      "url": "https://ugreenhackathon.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
@@ -81,10 +72,28 @@
       "url": "https://genhacks-open.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
+    },
+    {
+      "title": "SLAY HACKS",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Beginner Friendly",
+      "url": "https://slayy-hacks.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
     }
   ],
   "internships": [],
   "jobs": [
+    {
+      "title": "Remote Office Assistant",
+      "org": "Coalition Technologies ",
+      "location": "Worldwide",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Customer Service Representative",
       "org": "ShyftOff",
@@ -185,89 +194,112 @@
       "source": "Remotive"
     },
     {
-      "title": "Senior Data Engineer",
-      "org": "Lemon.io",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "title": "Business Automation & AI Manager (all genders)",
+      "org": "Foodji GmbH",
+      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-289361",
       "tag": "Job",
-      "source": "Remotive"
+      "source": "Arbeitnow"
     },
     {
-      "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
-      "org": "Munich Electrification",
+      "title": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
+      "org": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-crm-hubspot-marketing-automation-expert-gilching-104707",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Support AI Automations Specialist",
+      "org": "Aircallioinc",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-specialist-142644",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Support AI Automations Engineer",
+      "org": "Aircallioinc",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-engineer-390695",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sr. Solutions Architect - Automotive",
+      "org": "databricks",
       "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/hr-generalist-people-ops-automation-specialist-munich-216901",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-solutions-architect-automotive-munich-87503",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "title": "Sr. Solutions Architect",
+      "org": "databricks",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-solutions-architect-munich-65618",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "title": "Senior Automation Engineer, Device Farms",
+      "org": "Supercell",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "QA Automation Engineer - BeReal",
-      "org": "BeReal",
-      "location": "Paris",
+      "title": "Amazon Performance (PPC) & Automation Manager",
+      "org": "Ledger",
+      "location": "Paris, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ledger/amazon-performance-ppc-automation-manager-paris-140659",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
-      "org": "Exotec",
-      "location": "Ajaccio, France",
+      "title": "Support AI Automations Specialist",
+      "org": "Aircallioinc",
+      "location": "Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-200261",
+      "url": "https://www.arbeitnow.fr/jobs/companies/aircallioinc/support-ai-automations-specialist-38065",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "org": "Exotec",
-      "location": "Lille, France",
+      "title": "Support AI Automations Engineer",
+      "org": "Aircallioinc",
+      "location": "Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-187692",
+      "url": "https://www.arbeitnow.fr/jobs/companies/aircallioinc/support-ai-automations-engineer-176475",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Director, Digital Analytics, Experimentation, & Automation",
-      "org": "iFIT",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation",
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-165366",
       "tag": "Job",
-      "source": "Jobicy"
+      "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer",
-      "org": "Lingaro",
-      "location": "Poland",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/168619-test-automation-engineer",
+      "title": "Sr. Specialist Solutions Engineer - AI & ML",
+      "org": "databricks",
+      "location": "Amsterdam",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/sr-specialist-solutions-engineer-ai-ml-amsterdam-113659",
       "tag": "Job",
-      "source": "Jobicy"
+      "source": "Arbeitnow"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
