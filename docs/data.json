@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:58:18.152010+00:00",
+  "generated_at": "2026-12-15T00:44:04.090664+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -194,101 +194,74 @@
       "source": "Remotive"
     },
     {
-      "title": "Business Automation & AI Manager (all genders)",
-      "org": "Foodji GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "title": "Backend Engineer - Marketing Automation (m,f,x)",
+      "org": "hellofresh",
+      "location": "Berlin, Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-289361",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/backend-engineer-marketing-automation-mfx-berlin-berlin-134349",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
+      "title": "Senior Identity Engineer (Cloud and Automation)",
+      "org": "Flix",
+      "location": "Berlin, Berlin, Germany",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-identity-engineer-cloud-and-automation-berlin-90478",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Control System Engineer (m/f/d)",
+      "org": "Phlair",
+      "location": "M\u00fcnchen",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/phlair/control-system-engineer-munchen-43182",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Test Automation Engineer (m/f/d)",
       "org": "Quantum-Systems GmbH",
       "location": "Gilching, Bayern, Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-crm-hubspot-marketing-automation-expert-gilching-104707",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/test-automation-engineer-gilching-379012",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Support AI Automations Specialist",
-      "org": "Aircallioinc",
-      "location": "Remote",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-specialist-142644",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Support AI Automations Engineer",
-      "org": "Aircallioinc",
-      "location": "Remote",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-engineer-390695",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Solutions Architect - Automotive",
+      "title": "Solutions Architect (Media, Entertainment and Agencies) x2 New roles",
       "org": "databricks",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-solutions-architect-automotive-munich-87503",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Solutions Architect",
-      "org": "databricks",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-solutions-architect-munich-65618",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Automation Engineer, Device Farms",
-      "org": "Supercell",
       "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-media-entertainment-and-agencies-x2-new-roles-london-311981",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Amazon Performance (PPC) & Automation Manager",
-      "org": "Ledger",
-      "location": "Paris, France",
+      "title": "Sr. Specialist Solutions Architect - Platform Security and Cloud Infrastructure",
+      "org": "databricks",
+      "location": "Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ledger/amazon-performance-ppc-automation-manager-paris-140659",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-specialist-solutions-architect-platform-security-and-cloud-infrastructure-paris-213363",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Support AI Automations Specialist",
-      "org": "Aircallioinc",
-      "location": "Remote",
+      "title": "Test Automation Engineer UiPath/Tosca",
+      "org": "Infometis AG",
+      "location": "Z\u00fcrich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/aircallioinc/support-ai-automations-specialist-38065",
+      "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Support AI Automations Engineer",
-      "org": "Aircallioinc",
-      "location": "Remote",
+      "title": "Senior Mechatronics Engineer",
+      "org": "Loki",
+      "location": "Z\u00fcrich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/aircallioinc/support-ai-automations-engineer-176475",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-165366",
+      "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechatronics-engineer-zurich-180506",
       "tag": "Job",
       "source": "Arbeitnow"
     },
