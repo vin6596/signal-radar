@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:57:28.474697+00:00",
+  "generated_at": "2026-12-16T16:45:38.815690+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -85,6 +85,15 @@
   ],
   "internships": [],
   "jobs": [
+    {
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "org": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Remote Office Assistant",
       "org": "Coalition Technologies ",
@@ -185,56 +194,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Programmierer/Inbetriebnehmer (m/w/d)",
-      "org": "PURPLAN GmbH",
-      "location": "Wallenhorst",
+      "title": "Praktikant / Werkstudent (m/w/d) Projektmanagement Industrial Automation and Robotic Application",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/purplan-gmbh/programmierer-inbetriebnehmer-wallenhorst-9212",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/praktikant-werkstudent-projektmanagement-industrial-automation-and-robotic-application-munich-bavaria-245136",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Systems & Automation Engineer",
-      "org": "Jobgether",
-      "location": "Germany",
+      "title": "Senior Automation Specialist (m/w/d)",
+      "org": "cigus GmbH",
+      "location": "Isny im Allg\u00e4u, Baden-W\u00fcrttemberg, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
+      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/senior-automation-specialist-isny-im-allgau-231702",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Marketing Automation Engineer",
-      "org": "United Media",
-      "location": "London, England, United Kingdom",
+      "title": "Application & Automation Engineer Prozessoptimierung / Aqualogic\u00ae (m/w/d)",
+      "org": "cigus GmbH",
+      "location": "Rimpar , Bayern, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/marketing-automation-engineer-london-266144",
+      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/application-automation-engineer-prozessoptimierung-aqualogic-rimpar-656",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Automation Engineer",
-      "org": "United Media",
-      "location": "London, England, United Kingdom",
+      "title": "SPS-Softwareentwickler (m/w/d) Rockwell Automation",
+      "org": "cigus GmbH",
+      "location": "Crailsheim, Baden-W\u00fcrttemberg, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-automation-engineer-london-150975",
+      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/sps-softwareentwickler-rockwell-automation-crailsheim-26690",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Head of DevOps | Global Operations & Automation",
+      "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
       "org": "OnTarget Communications",
-      "location": "London, Greater London, United Kingdom",
+      "location": "Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/head-of-devops-global-operations-automation-london-180530",
+      "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-berlin-169061",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "org": "Customs Support Group",
-      "location": "Remote job",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "title": "Solutions Engineer - Italian Speaking",
+      "org": "Algolia",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/algolia/solutions-engineer-italian-speaking-paris-395346",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -248,22 +257,24 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Systems & Automation Engineer",
-      "org": "Jobgether",
-      "location": "Switzerland",
+      "title": "Senior Controls Engineer",
+      "org": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-481524",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Systems & Automation Engineer",
-      "org": "Jobgether",
-      "location": "Netherlands",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/ai-systems-automation-engineer-netherlands-282928",
+      "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
+      "org": "Headway.co",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness",
       "tag": "Job",
-      "source": "Arbeitnow"
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
