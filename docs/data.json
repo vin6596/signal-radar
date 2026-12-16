@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:44:04.090664+00:00",
+  "generated_at": "2026-12-16T01:57:28.474697+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -16,15 +16,6 @@
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "QNX Global Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "IoT",
-      "url": "https://qnx.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Beginner Friendly",
       "url": "https://slayy-hacks.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Code for Humanity",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Education",
+      "url": "https://code-for-humanity.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -185,92 +185,83 @@
       "source": "Remotive"
     },
     {
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "org": "Mitre Media",
-      "location": "USA, Canada, USA timezones",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
-      "title": "Backend Engineer - Marketing Automation (m,f,x)",
-      "org": "hellofresh",
-      "location": "Berlin, Berlin",
+      "title": "Programmierer/Inbetriebnehmer (m/w/d)",
+      "org": "PURPLAN GmbH",
+      "location": "Wallenhorst",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/backend-engineer-marketing-automation-mfx-berlin-berlin-134349",
+      "url": "https://www.arbeitnow.com/jobs/companies/purplan-gmbh/programmierer-inbetriebnehmer-wallenhorst-9212",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Identity Engineer (Cloud and Automation)",
-      "org": "Flix",
-      "location": "Berlin, Berlin, Germany",
+      "title": "AI Systems & Automation Engineer",
+      "org": "Jobgether",
+      "location": "Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-identity-engineer-cloud-and-automation-berlin-90478",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Control System Engineer (m/f/d)",
-      "org": "Phlair",
-      "location": "M\u00fcnchen",
+      "title": "Marketing Automation Engineer",
+      "org": "United Media",
+      "location": "London, England, United Kingdom",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/phlair/control-system-engineer-munchen-43182",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/marketing-automation-engineer-london-266144",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer (m/f/d)",
-      "org": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
+      "title": "AI Automation Engineer",
+      "org": "United Media",
+      "location": "London, England, United Kingdom",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/test-automation-engineer-gilching-379012",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-automation-engineer-london-150975",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Solutions Architect (Media, Entertainment and Agencies) x2 New roles",
-      "org": "databricks",
-      "location": "London",
+      "title": "Head of DevOps | Global Operations & Automation",
+      "org": "OnTarget Communications",
+      "location": "London, Greater London, United Kingdom",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-media-entertainment-and-agencies-x2-new-roles-london-311981",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/head-of-devops-global-operations-automation-london-180530",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Sr. Specialist Solutions Architect - Platform Security and Cloud Infrastructure",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-specialist-solutions-architect-platform-security-and-cloud-infrastructure-paris-213363",
+      "title": "Customs AI Integration & Automation Engineer (France)",
+      "org": "Customs Support Group",
+      "location": "Remote job",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer UiPath/Tosca",
-      "org": "Infometis AG",
-      "location": "Z\u00fcrich",
+      "title": "Process Engineer \u2013 Photonic Packaging (m/f/d)",
+      "org": "Swiss Photonic Integration Center (Swiss PIC)",
+      "location": "Villigen",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/process-engineer-photonic-packaging-villigen-100874",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Mechatronics Engineer",
-      "org": "Loki",
-      "location": "Z\u00fcrich",
+      "title": "AI Systems & Automation Engineer",
+      "org": "Jobgether",
+      "location": "Switzerland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechatronics-engineer-zurich-180506",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Sr. Specialist Solutions Engineer - AI & ML",
-      "org": "databricks",
-      "location": "Amsterdam",
+      "title": "AI Systems & Automation Engineer",
+      "org": "Jobgether",
+      "location": "Netherlands",
       "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/sr-specialist-solutions-engineer-ai-ml-amsterdam-113659",
+      "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/ai-systems-automation-engineer-netherlands-282928",
       "tag": "Job",
       "source": "Arbeitnow"
     },
