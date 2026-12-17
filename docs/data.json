@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:47:50.706927+00:00",
+  "generated_at": "2026-12-17T12:29:18.575767+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -194,83 +194,74 @@
       "source": "Remotive"
     },
     {
-      "title": "Solutions Architect, CustomerLake",
-      "org": "databricks",
-      "location": "Berlin; Munich",
+      "title": "Pilotanlagenbetrieb & Engineering (Verfahrenstechnik / Anlagen- / Maschinenbau (w/m/d))",
+      "org": "Valoron GmbH",
+      "location": "Garching",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409",
+      "url": "https://www.arbeitnow.com/jobs/companies/valoron-gmbh/pilotanlagenbetrieb-engineering-verfahrenstechnik-anlagen-maschinenbau-garching-15836",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Forward Deployed Robotics Engineer \u2013 Hardware, Software & Customer Installations (m/f/d)",
-      "org": "Batch Robotics GmbH",
-      "location": "Munich",
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-155945",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Data and AI Automation Analyst",
-      "org": "hellofresh",
-      "location": "Sydney, Australia",
+      "title": "Founding Robotics Engineer - Manipulation",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/senior-data-and-ai-automation-analyst-sydney-australia-176570",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-338628",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Analytics and AI Automation Lead",
-      "org": "hellofresh",
-      "location": "Sydney, Australia",
+      "title": "Founding Robotics Engineer - Simulation / RL",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/analytics-and-ai-automation-lead-sydney-australia-479485",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-415806",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Solutions Architect, CustomerLake",
-      "org": "databricks",
-      "location": "London",
+      "title": "Growth Manager AI & Automation (m/w/d) \u2013 Junior / Mid",
+      "org": "LiloPlus",
+      "location": "Hamburg",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-customerlake-london-68160",
+      "url": "https://www.arbeitnow.com/jobs/companies/liloplus/growth-manager-ai-automation-junior-mid-hamburg-493597",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Lead Automation Engineer",
-      "org": "Odaseva",
-      "location": "Paris",
+      "title": "Senior Control Systems Engineer",
+      "org": "Cambridge Aerospace",
+      "location": "Cambridge",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/senior-control-systems-engineer-cambridge-141723",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Solutions Architect, CustomerLake",
-      "org": "databricks",
-      "location": "Paris",
+      "title": "Senior Director, Controls & Automation",
+      "org": "Stack Infrastructure Emea",
+      "location": "London Office",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-customerlake-paris-491846",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stack-infrastructure-emea/senior-director-controls-automation-london-267909",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-      "org": "databricks",
-      "location": "Paris",
+      "title": "Senior Technical Architect & Developer \u2013 Marketing Automation",
+      "org": "Sonarsource",
+      "location": "Geneva",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Manager, Field Engineering France  - Specialist Solutions Architects",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/manager-field-engineering-france-specialist-solutions-architects-paris-6247",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-technical-architect-developer-marketing-automation-geneva-411270",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -302,13 +293,13 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
-      "org": "Headway.co",
+      "title": "Automation Engineer",
+      "org": "RFA",
       "location": "USA",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness",
+      "url": "https://jobicy.com/jobs/169517-automation-engineer",
       "tag": "Job",
       "source": "Jobicy"
     },
