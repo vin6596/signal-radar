@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:29:18.575767+00:00",
+  "generated_at": "2026-12-17T21:49:49.564068+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -83,7 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Automation/Electrical Intern",
+      "org": "Quantumdiamonds",
+      "location": "Munich HQ",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/automation-electrical-intern-munich-95667",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Tech Lead Full-Stack Rails Engineer",
@@ -194,65 +204,83 @@
       "source": "Remotive"
     },
     {
-      "title": "Pilotanlagenbetrieb & Engineering (Verfahrenstechnik / Anlagen- / Maschinenbau (w/m/d))",
-      "org": "Valoron GmbH",
-      "location": "Garching",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/valoron-gmbh/pilotanlagenbetrieb-engineering-verfahrenstechnik-anlagen-maschinenbau-garching-15836",
+      "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
+      "org": "1KOMMA5\u02da",
+      "location": "Berlin",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Founding Robotics Engineer - Navigation and Safety",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "Senior AI Product Engineer",
+      "org": "nice",
+      "location": "Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-155945",
+      "url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Founding Robotics Engineer - Manipulation",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "SPS-Programmierer / Elektrotechniker m/w/d",
+      "org": "HAWE Micro Fluid GmbH",
+      "location": "Barbing",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-338628",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Founding Robotics Engineer - Simulation / RL",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
+      "org": "OnTarget Communications",
+      "location": "Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-415806",
+      "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-berlin-48578",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Growth Manager AI & Automation (m/w/d) \u2013 Junior / Mid",
-      "org": "LiloPlus",
-      "location": "Hamburg",
+      "title": "Entwicklungsingenieur Solar Tracker Design (gn)",
+      "org": "Ideematec Deutschland GmbH",
+      "location": "Wallerfing",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/liloplus/growth-manager-ai-automation-junior-mid-hamburg-493597",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideematec-deutschland-gmbh/entwicklungsingenieur-solar-tracker-design-gn-wallerfing-359424",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Control Systems Engineer",
-      "org": "Cambridge Aerospace",
-      "location": "Cambridge",
+      "title": "Marketing Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/senior-control-systems-engineer-cambridge-141723",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Director, Controls & Automation",
-      "org": "Stack Infrastructure Emea",
-      "location": "London Office",
+      "title": "AI Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/stack-infrastructure-emea/senior-director-controls-automation-london-267909",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-327894",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-345843",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "MSAT Process Expert",
+      "org": "Coopers Group AG",
+      "location": "Brugg",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/msat-process-expert-brugg-345239",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -264,44 +292,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-technical-architect-developer-marketing-automation-geneva-411270",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "PLC Software Engineer",
-      "org": "Secheron S Dot A",
-      "location": "Satigny, Switzerland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Team Lead AI & Automation",
-      "org": "Rockfeather",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/team-lead-ai-automation-rotterdam-95186",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Medior AI & Automation Consultant",
-      "org": "Rockfeather",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-ai-automation-consultant-rotterdam-154951",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Automation Engineer",
-      "org": "RFA",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/169517-automation-engineer",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
