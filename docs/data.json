@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:49:49.564068+00:00",
+  "generated_at": "2026-12-18T12:04:17.474318+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -38,20 +38,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Build with AI - PICO Space Program",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "AR/VR",
-      "url": "https://pico-space-program.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
       "type": "Beginner Friendly",
       "url": "https://arbiter-hacks-v1.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "AR/VR",
+      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -83,18 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [
-    {
-      "title": "Automation/Electrical Intern",
-      "org": "Quantumdiamonds",
-      "location": "Munich HQ",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/automation-electrical-intern-munich-95667",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    }
-  ],
+  "internships": [],
   "jobs": [
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "org": "YNAB",
+      "location": "USA",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Tech Lead Full-Stack Rails Engineer",
       "org": "Mitre Media",
@@ -204,92 +203,47 @@
       "source": "Remotive"
     },
     {
-      "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
-      "org": "1KOMMA5\u02da",
-      "location": "Berlin",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+      "title": "Robotics Test Automation Engineer (m/f/d)",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior AI Product Engineer",
-      "org": "nice",
-      "location": "Remote",
+      "title": "Test Automation Engineer (f/m/d)",
+      "org": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "SPS-Programmierer / Elektrotechniker m/w/d",
-      "org": "HAWE Micro Fluid GmbH",
-      "location": "Barbing",
+      "title": "Test Automation Engineer (f/m/d)",
+      "org": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
-      "org": "OnTarget Communications",
-      "location": "Berlin",
+      "title": "Lead Product Quality Engineer & Test Automation",
+      "org": "Neuralconcept",
+      "location": "Lausanne",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-berlin-48578",
+      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Entwicklungsingenieur Solar Tracker Design (gn)",
-      "org": "Ideematec Deutschland GmbH",
-      "location": "Wallerfing",
+      "title": "Electrical Engineer",
+      "org": "Enactintelligence",
+      "location": "Z\u00fcrich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideematec-deutschland-gmbh/entwicklungsingenieur-solar-tracker-design-gn-wallerfing-359424",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Marketing Automation Engineer",
-      "org": "Privateequityinsights",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AI Automation Engineer",
-      "org": "Privateequityinsights",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-327894",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-345843",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "MSAT Process Expert",
-      "org": "Coopers Group AG",
-      "location": "Brugg",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/msat-process-expert-brugg-345239",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Technical Architect & Developer \u2013 Marketing Automation",
-      "org": "Sonarsource",
-      "location": "Geneva",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-technical-architect-developer-marketing-automation-geneva-411270",
+      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/electrical-engineer-zurich-175035",
       "tag": "Job",
       "source": "Arbeitnow"
     },
