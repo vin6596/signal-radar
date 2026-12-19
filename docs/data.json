@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:38:55.382118+00:00",
+  "generated_at": "2026-12-19T11:34:06.793968+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -203,92 +203,65 @@
       "source": "Remotive"
     },
     {
-      "title": "Business Automation & AI Manager (all genders)",
-      "org": "Foodji GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "title": "Senior MAIT Electrical and Test Engineer",
+      "org": "The Exploration Company",
+      "location": "Munich, Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-382346",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-mait-electrical-and-test-engineer-munich-375600",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "UAV / Robotics Integration Field Engineer - Hardware",
-      "org": "Se3",
-      "location": "Undisclosed test site 35km from Munich",
+      "title": "AIT Electrical/Harness Technician",
+      "org": "The Exploration Company",
+      "location": "Munich, Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-robotics-integration-field-engineer-hardware-erding-269358",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/ait-electrical-harness-technician-munich-132150",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Projektingenieur Verfahrenstechnik (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Munich",
+      "title": "MAIT Electrical and Test Engineer",
+      "org": "The Exploration Company",
+      "location": "Munich, Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektingenieur-verfahrenstechnik-munich-90922",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Prozessingenieur (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Pfaffenhofen an der Ilm",
+      "title": "CAD Design Engineer -Thermal Control System",
+      "org": "The Exploration Company",
+      "location": "Munich, Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-299061",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-186748",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "(Senior) Integration & Automation Manager (m/w/d)",
-      "org": "New Flag GmbH",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/new-flag-gmbh/senior-integration-automation-manager-munich-263797",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Automation Engineer (m/w/d)",
-      "org": "group24 AG",
-      "location": "D\u00fcsseldorf",
+      "title": "QA Automation Engineer (Backend)",
+      "org": "Ideasoft",
+      "location": "Remote",
       "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Backend Engineer - Marketing Automation (all genders)",
-      "org": "hellofresh",
-      "location": "Berlin, Berlin",
+      "title": "Automation Engineer (PLC/SCADA) (m/f/d)",
+      "org": "Stealthrocketrystartup",
+      "location": "Germany",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463",
+      "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Solutions Architect - Digital Natives and Startups",
-      "org": "databricks",
-      "location": "Berlin; Munich",
+      "title": "Ing\u00e9nieur\u00b7e Automation",
+      "org": "cross-ING AG",
+      "location": "Yverdon-les-Bains, Waadt, Schweiz",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-digital-natives-and-startups-berlin-munich-478988",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Manager, Field Engineering - CustomerLake",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-manager-field-engineering-customerlake-paris-130391",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/ingenieure-automation-yverdon-les-bains-285826",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -343,15 +316,6 @@
       "location": "Stans, Nidwalden, Switzerland",
       "type": "On-site",
       "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-mechatronics-systems-engineer-stans-178694",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Product Quality Engineer & Test Automation",
-      "org": "Neuralconcept",
-      "location": "Lausanne",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
       "tag": "Job",
       "source": "Arbeitnow"
     },
