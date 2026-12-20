@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:55:24.613812+00:00",
+  "generated_at": "2026-12-20T11:42:29.617026+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -85,6 +85,15 @@
   ],
   "internships": [],
   "jobs": [
+    {
+      "title": "Senior React Full-stack Developer",
+      "org": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "type": "full_time",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "tag": "Job",
+      "source": "Remotive"
+    },
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
       "org": "YNAB",
@@ -203,6 +212,24 @@
       "source": "Remotive"
     },
     {
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "org": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Security Engineer \u2013 Offensive Automation & WAF (m/f/d)",
+      "org": "Auto1Group",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-offensive-automation-waf-hq-berlin-bergmannstr-214bergmannstr-206935",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Instrumentation Development Embedded Engineer",
       "org": "Proxima Fusion GmbH",
       "location": "Munich",
@@ -212,38 +239,11 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior MAIT Electrical and Test Engineer",
-      "org": "The Exploration Company",
-      "location": "Munich, Germany",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "org": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-mait-electrical-and-test-engineer-munich-375600",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AIT Electrical/Harness Technician",
-      "org": "The Exploration Company",
-      "location": "Munich, Germany",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/ait-electrical-harness-technician-munich-132150",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "MAIT Electrical and Test Engineer",
-      "org": "The Exploration Company",
-      "location": "Munich, Germany",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "CAD Design Engineer -Thermal Control System",
-      "org": "The Exploration Company",
-      "location": "Munich, Germany",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -291,26 +291,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "26031 Senior Process Engineer (A)",
-      "org": "Gut Personal Consulting GmbH",
-      "location": "Wetzikon",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/gut-personal-consulting-gmbh/26031-senior-process-engineer-a-wetzikon-102607",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "org": "Dropbox",
-      "location": "Ireland",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
