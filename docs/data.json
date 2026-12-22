@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:06:40.083156+00:00",
+  "generated_at": "2026-12-22T13:34:41.928360+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -56,20 +56,20 @@
       "source": "Devpost"
     },
     {
-      "title": "GenHacks",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly",
-      "url": "https://genhacks-open.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "ForgeHacks December 2026",
       "org": "Devpost",
       "location": "Online",
       "type": "Beginner Friendly",
       "url": "https://forgehacks-december-2026.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "GenHacks",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Beginner Friendly",
+      "url": "https://genhacks-open.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -203,38 +203,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Anlagentechniker / Industriemeister / Prozessingenieur f\u00fcr Schmelztechnik / Metallurgie (m/w/d)",
-      "org": "Remloy GmbH",
-      "location": "Bitterfeld-Wolfen",
+      "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
+      "org": "1KOMMA5\u02da",
+      "location": "Berlin",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/remloy-gmbh/anlagentechniker-industriemeister-prozessingenieur-fur-schmelztechnik-metallurgie-bitterfeld-wolfen-16984",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-187434",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Working Student (f/m/x) Robot Remote Operator",
-      "org": "Magazino GmbH",
-      "location": "Munich",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Werkstudent (w/m/x) Robot Remote Operator",
-      "org": "Magazino GmbH",
-      "location": "Munich",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Junior Data & Automation Engineer",
-      "org": "Pigment",
-      "location": "Paris",
+      "title": "SPS-Programmierer f\u00fcr Service und OT-Security (m/w/d)",
+      "org": "Eggersmann - Gruppe",
+      "location": "Bad Oeynhausen",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+      "url": "https://www.arbeitnow.com/jobs/companies/eggersmann-gruppe/sps-programmierer-fur-service-und-ot-security-bad-oeynhausen-492153",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Prozessingenieur (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Dresden",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-85432",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Electrical Engineer (m/f/d), Ground Systems",
+      "org": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-electrical-engineer-ground-systems-parsdorf-bavaria-311230",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sr. Solutions Architect",
+      "org": "databricks",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/sr-solutions-architect-london-52034",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Customer Success Manager",
+      "org": "Anybotics",
+      "location": "Zurich",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/anybotics/customer-success-manager-zurich-456407",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -255,17 +273,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-251491",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "QA Automation Engineer, Oracle ERP",
-      "org": "Discord",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
