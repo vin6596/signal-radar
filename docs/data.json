@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:34:41.928360+00:00",
+  "generated_at": "2026-12-22T22:46:46.843708+00:00",
   "hackathons": [
-    {
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Machine Learning/AI",
-      "url": "https://codegeist2026.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
     {
       "title": "Open Agentic Web Challenge",
       "org": "Devpost",
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Beginner Friendly",
       "url": "https://slayy-hacks.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Nebius AI Builder Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -203,47 +203,11 @@
       "source": "Remotive"
     },
     {
-      "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
-      "org": "1KOMMA5\u02da",
-      "location": "Berlin",
+      "title": "Electrical Project Engineer",
+      "org": "Avk",
+      "location": "Maidenhead",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-187434",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "SPS-Programmierer f\u00fcr Service und OT-Security (m/w/d)",
-      "org": "Eggersmann - Gruppe",
-      "location": "Bad Oeynhausen",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/eggersmann-gruppe/sps-programmierer-fur-service-und-ot-security-bad-oeynhausen-492153",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Prozessingenieur (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Dresden",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-85432",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Electrical Engineer (m/f/d), Ground Systems",
-      "org": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-electrical-engineer-ground-systems-parsdorf-bavaria-311230",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Solutions Architect",
-      "org": "databricks",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/sr-solutions-architect-london-52034",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/avk/electrical-project-engineer-maidenhead-485886",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -266,13 +230,35 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Controls Engineer",
-      "org": "AMF Bakery Systems B.V.",
-      "location": "Gorinchem, Zuid-Holland, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-251491",
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "org": "Itility B.V.",
+      "location": "Werken op afstand",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Test Automation Engineer (f/m/d)",
+      "org": "ecosio",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "tag": "Job",
+      "source": "Jobicy"
+    },
+    {
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "org": "ecosio",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
