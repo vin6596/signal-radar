@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:24:30.604786+00:00",
+  "generated_at": "2026-12-22T00:06:40.083156+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -203,29 +203,29 @@
       "source": "Remotive"
     },
     {
-      "title": "Growth Engineer \u2013 Outbound & Data Automation (m/w/d)",
-      "org": "eFLY Marketplace Services GmbH",
-      "location": "Stuttgart",
+      "title": "Anlagentechniker / Industriemeister / Prozessingenieur f\u00fcr Schmelztechnik / Metallurgie (m/w/d)",
+      "org": "Remloy GmbH",
+      "location": "Bitterfeld-Wolfen",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-301510",
+      "url": "https://www.arbeitnow.com/jobs/companies/remloy-gmbh/anlagentechniker-industriemeister-prozessingenieur-fur-schmelztechnik-metallurgie-bitterfeld-wolfen-16984",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Flight Control System Engineer",
-      "org": "Hypersonica",
+      "title": "Working Student (f/m/x) Robot Remote Operator",
+      "org": "Magazino GmbH",
       "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/flight-control-system-engineer-munich-87127",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "ABM Operations Manager, AI & Automation",
-      "org": "Relex",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relex/abm-operations-manager-ai-automation-london-248941",
+      "title": "Werkstudent (w/m/x) Robot Remote Operator",
+      "org": "Magazino GmbH",
+      "location": "Munich",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -235,6 +235,15 @@
       "location": "Paris",
       "type": "On-site",
       "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-261918",
       "tag": "Job",
       "source": "Arbeitnow"
     },
