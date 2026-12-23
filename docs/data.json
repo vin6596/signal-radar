@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:46:46.843708+00:00",
+  "generated_at": "2026-12-23T13:11:47.057555+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -185,15 +185,6 @@
       "source": "Remotive"
     },
     {
-      "title": "Produktspezialist:in (German-speaking)",
-      "org": "Creative Force ",
-      "location": "Europe, EMEA, Germany, European timezones",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
       "title": "WordPress Theme & Plugin Developer",
       "org": "Steward Web Development",
       "location": "Americas, LATAM, Canada, USA timezones",
@@ -203,60 +194,87 @@
       "source": "Remotive"
     },
     {
-      "title": "Electrical Project Engineer",
-      "org": "Avk",
-      "location": "Maidenhead",
+      "title": "Elektroingenieur / Elektrotechniker (gn) | Steuerungstechnik f\u00fcr Solar-Tracker",
+      "org": "Ideematec Deutschland GmbH",
+      "location": "Wallerfing",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/avk/electrical-project-engineer-maidenhead-485886",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideematec-deutschland-gmbh/elektroingenieur-elektrotechniker-gn-steuerungstechnik-fur-solar-tracker-wallerfing-471364",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Customer Success Manager",
-      "org": "Anybotics",
+      "title": "Automation, IT Systems & Security Specialist (m/f/d)",
+      "org": "RobCo",
+      "location": "Munich",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-136000",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Electrical / Electronics Technician",
+      "org": "Proxima Fusion GmbH",
       "location": "Zurich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/anybotics/customer-success-manager-zurich-456407",
+      "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/electrical-electronics-technician-zurich-166214",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
+      "title": "IT Business Process Engineer (AMOS)",
+      "org": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-261918",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-basel-138537",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
-      "org": "Itility B.V.",
-      "location": "Werken op afstand",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "title": "Senior Research Leader",
+      "org": "Secheron S Dot A",
+      "location": "Satigny, Switzerland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/senior-research-leader-satigny-144515",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "title": "Business Development Engineer",
+      "org": "Secheron S Dot A",
+      "location": "Satigny, Switzerland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/business-development-engineer-satigny-465386",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Finance AI & Automation Analyst",
+      "org": "Experiencegift",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Process Automation Specialist",
+      "org": "Nebius",
+      "location": "Europe",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
       "tag": "Job",
       "source": "Jobicy"
     },
     {
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "org": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "title": "Head of Electrical Engineering EMEA",
+      "org": "Nebius",
+      "location": "Europe",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+      "url": "https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea",
       "tag": "Job",
       "source": "Jobicy"
     },
