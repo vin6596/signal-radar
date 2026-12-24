@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:37:23.161107+00:00",
+  "generated_at": "2026-12-24T13:20:46.147457+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -56,6 +56,15 @@
       "source": "Devpost"
     },
     {
+      "title": "Nebius AI Builder Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
       "title": "GenHacks",
       "org": "Devpost",
       "location": "Online",
@@ -72,37 +81,9 @@
       "url": "https://slayy-hacks.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
-    },
-    {
-      "title": "Nebius AI Builder Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Machine Learning/AI",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
     }
   ],
-  "internships": [
-    {
-      "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
-      "org": "Decathlontechnology",
-      "location": "Lille, Upline, Nord; Paris, Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-309919",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
-      "org": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-      "location": "Lille, Upline, Nord; Paris, Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-266426",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    }
-  ],
+  "internships": [],
   "jobs": [
     {
       "title": "Senior React Full-stack Developer",
@@ -213,29 +194,101 @@
       "source": "Remotive"
     },
     {
-      "title": "Forward Deployed Robotics Engineer \u2013 Hardware, Software & Customer Installations (m/f/d)",
-      "org": "Batch Robotics GmbH",
-      "location": "Munich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
+      "org": "Camunda",
+      "location": "Remote",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Test Automation Engineer \u2013 Python (m/w/d) Vorstellung auf CTO-Ebene",
-      "org": "wabcon",
-      "location": "Dresden",
+      "title": "Senior Test Engineer \u2013 Mechanical Flight Control System (all genders)",
+      "org": "v\u00e6ridion",
+      "location": "EDMO Manufacturing & Testing Facility",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-test-engineer-mechanical-flight-control-system-all-genders-munich-242298",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Business Automation & AI Manager (all genders)",
-      "org": "Foodji GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+      "org": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-434433",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "org": "Fioneer",
+      "location": "Germany",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Forward Deployed Engineer for Robotics (m/f/d)",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Solutions Architect - Lakebase, OLTP",
+      "org": "databricks",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-lakebase-oltp-london-360922",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Automation Engineer, Device Farms",
+      "org": "Supercell",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sr.Manager Field Engineering, Digital Natives & Emerging Enterprise France",
+      "org": "databricks",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/srmanager-field-engineering-digital-natives-emerging-enterprise-france-paris-452857",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Solutions Architect Greenfield Enterprise France",
+      "org": "databricks",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-greenfield-enterprise-france-paris-453575",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "IT Business Process Engineer (AMOS) - Aviation",
+      "org": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-basel-305632",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -247,6 +300,17 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/projektmanagerin-category-marketing-ai-automation-magenwil-217328",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Data Center Commissioning Engineer",
+      "org": "Armada",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/171127-senior-data-center-commissioning-engineer",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
