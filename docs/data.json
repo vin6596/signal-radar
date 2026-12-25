@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:09:08.973062+00:00",
+  "generated_at": "2026-12-25T22:31:11.075496+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -74,11 +74,11 @@
       "source": "Devpost"
     },
     {
-      "title": "SLAY HACKS",
+      "title": "Zyrelyx Global AI Hackathon",
       "org": "Devpost",
       "location": "Online",
-      "type": "Beginner Friendly",
-      "url": "https://slayy-hacks.devpost.com/",
+      "type": "Machine Learning/AI",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -194,6 +194,33 @@
       "source": "Remotive"
     },
     {
+      "title": "Prozessingenieur (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Dresden",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-127684",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Prozessingenieur (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Pfaffenhofen an der Ilm",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-316587",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-177472",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "IT Business Process Engineer (AMOS) - Aviation",
       "org": "OnTarget Communications",
       "location": "Bordeaux, Nouvelle-Aquitaine, France",
@@ -203,33 +230,13 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
-      "org": "Exotec",
-      "location": "Ajaccio, France",
+      "title": "Senior Controls Engineer",
+      "org": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-187421",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "org": "Exotec",
-      "location": "Lille, France",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-60297",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Field Engineer",
-      "org": "Teleport",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/171444-senior-field-engineer",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
