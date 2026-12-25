@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:31:35.039452+00:00",
+  "generated_at": "2026-12-25T13:09:08.973062+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -194,67 +194,42 @@
       "source": "Remotive"
     },
     {
-      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-      "org": "Camunda",
-      "location": "Remote",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Test Engineer \u2013 Mechanical Flight Control System (all genders)",
-      "org": "v\u00e6ridion",
-      "location": "EDMO Manufacturing & Testing Facility",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-test-engineer-mechanical-flight-control-system-all-genders-munich-242298",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AI Solutions Engineer, Business Automation (f/m/d)",
-      "org": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Test & Commissioning Engineer",
-      "org": "Avk",
-      "location": "Haydock",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/avk/test-commissioning-engineer-saint-helens-388201",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr.Manager Field Engineering, Digital Natives & Emerging Enterprise France",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/srmanager-field-engineering-digital-natives-emerging-enterprise-france-paris-452857",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Solutions Architect Greenfield Enterprise France",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-greenfield-enterprise-france-paris-453575",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
       "title": "IT Business Process Engineer (AMOS) - Aviation",
       "org": "OnTarget Communications",
-      "location": "Basel, Basel-Stadt, Switzerland",
+      "location": "Bordeaux, Nouvelle-Aquitaine, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-basel-305632",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-bordeaux-331556",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+      "org": "Exotec",
+      "location": "Ajaccio, France",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-187421",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "org": "Exotec",
+      "location": "Lille, France",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-60297",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Field Engineer",
+      "org": "Teleport",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/171444-senior-field-engineer",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
