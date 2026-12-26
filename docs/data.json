@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:32:28.351176+00:00",
+  "generated_at": "2026-12-26T21:26:46.675295+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -185,6 +185,15 @@
       "source": "Remotive"
     },
     {
+      "title": "AI & Automation Lead (f/m/x)",
+      "org": "Lemon Markets",
+      "location": "Berlin (Hybrid)",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Solutions Architect \u2013 Public Sector",
       "org": "databricks",
       "location": "Munich",
@@ -221,20 +230,11 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Prozessingenieur (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Dresden",
+      "title": "Electrical Distribution Engineer",
+      "org": "Proxima Fusion GmbH",
+      "location": "Zurich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-127684",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Prozessingenieur (m/w/d)",
-      "org": "MY Humancapital GmbH",
-      "location": "Pfaffenhofen an der Ilm",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-316587",
+      "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/electrical-distribution-engineer-zurich-296256",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -275,13 +275,13 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Software Engineer, Marketing AI & Automation",
-      "org": "TRM Labs",
-      "location": "Brazil,  USA",
+      "title": "Electrical III",
+      "org": "CannonDesign",
+      "location": "USA",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
+      "url": "https://jobicy.com/jobs/171842-electrical-iii",
       "tag": "Job",
       "source": "Jobicy"
     },
