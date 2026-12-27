@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:26:46.675295+00:00",
+  "generated_at": "2026-12-27T12:44:31.886168+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -65,20 +65,20 @@
       "source": "Devpost"
     },
     {
-      "title": "GenHacks",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly",
-      "url": "https://genhacks-open.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Zyrelyx Global AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Code for Humanity",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Education",
+      "url": "https://code-for-humanity.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -185,6 +185,15 @@
       "source": "Remotive"
     },
     {
+      "title": "Senior Control Systems Engineer \u2013 Vehicle Dynamics & Abstraction (m/f/d)",
+      "org": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "AI & Automation Lead (f/m/x)",
       "org": "Lemon Markets",
       "location": "Berlin (Hybrid)",
@@ -199,33 +208,6 @@
       "location": "Munich",
       "type": "On-site",
       "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-public-sector-munich-397521",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Systems Designer (all genders)",
-      "org": "v\u00e6ridion",
-      "location": "Munich HQ",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Teamleiter (m/w/d)\u00a0- Automation & Instandhaltung",
-      "org": "Teampicnic",
-      "location": "Falkensee, Brandenburg",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
-      "org": "Teampicnic",
-      "location": "Berlin, Berlin",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -273,17 +255,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical III",
-      "org": "CannonDesign",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/171842-electrical-iii",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
