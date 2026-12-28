@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:55:07.859230+00:00",
+  "generated_at": "2026-12-28T15:42:36.380769+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -85,15 +85,6 @@
   ],
   "internships": [],
   "jobs": [
-    {
-      "title": "Senior React Full-stack Developer",
-      "org": "Lemon.io",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "type": "full_time",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "tag": "Job",
-      "source": "Remotive"
-    },
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
       "org": "YNAB",
@@ -185,6 +176,24 @@
       "source": "Remotive"
     },
     {
+      "title": "IT Business Process Engineer - Aviation",
+      "org": "OnTarget Communications",
+      "location": "Bordeaux, Nouvelle-Aquitaine, France",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/it-business-process-engineer-aviation-bordeaux-359321",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Manager, Field Engineering France",
+      "org": "databricks",
+      "location": "Paris",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/manager-field-engineering-france-paris-202930",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Electrical Distribution Engineer",
       "org": "Proxima Fusion GmbH",
       "location": "Zurich",
@@ -221,22 +230,13 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Controls Engineer",
-      "org": "AMF Bakery Systems B.V.",
-      "location": "Gorinchem, Zuid-Holland, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Contracts Manager - Renewable Energy",
-      "org": "SB Energy",
+      "title": "Senior Field Engineer (Pre-Sales/Forward Deployed)",
+      "org": "Cognite",
       "location": "USA",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/172212-sr-contracts-manager-renewable-energy-2",
+      "url": "https://jobicy.com/jobs/172450-senior-field-engineer-pre-sales-forward-deployed-2",
       "tag": "Job",
       "source": "Jobicy"
     },
