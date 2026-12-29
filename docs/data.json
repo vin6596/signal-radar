@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:38:27.055684+00:00",
+  "generated_at": "2026-12-29T23:10:07.391270+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -83,17 +83,7 @@
       "source": "Devpost"
     }
   ],
-  "internships": [
-    {
-      "title": "Intern \u2013 Automation, AI & Data Analytics (w/m/d)",
-      "org": "Enpal",
-      "location": "Berlin",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    }
-  ],
+  "internships": [],
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -186,6 +176,24 @@
       "source": "Remotive"
     },
     {
+      "title": "Electronics Test Engineer (m/f/d)",
+      "org": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
+      "org": "NOVAPAC Verpackungsmaschinen GmbH",
+      "location": "Wangen im Allg\u00e4u",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Manufacturing & Quality Engineer \u2013 AI & Automation (m/w/d)",
       "org": "Probatix Health GmbH",
       "location": "Berlin",
@@ -204,15 +212,6 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Business Automation & AI Manager (all genders)",
-      "org": "Foodji GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-190339",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
       "title": "Automation Engineer / SPS-Programmierer",
       "org": "Synovolt AG",
       "location": "Thun",
@@ -220,6 +219,26 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Product Manager \u2013 Optical Control System (D/F/M)",
+      "org": "Qphox",
+      "location": "Delft",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Sr. Supplier NPI & Industrialization Engineer, Electrical (PCB/PCBA)",
+      "org": "Reliable Robotics Corporation",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/173191-sr-supplier-npi-industrialization-engineer-electrical-pcb-pcba",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
