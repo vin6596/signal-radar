@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:42:36.380769+00:00",
+  "generated_at": "2026-12-29T01:31:14.595279+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -38,20 +38,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Build with AI - PICO Space Program",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "AR/VR",
-      "url": "https://pico-space-program.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Nebius AI Builder Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "AR/VR",
+      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -176,6 +176,15 @@
       "source": "Remotive"
     },
     {
+      "title": "Business Automation & AI Manager (all genders)",
+      "org": "Foodji GmbH",
+      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-190339",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "IT Business Process Engineer - Aviation",
       "org": "OnTarget Communications",
       "location": "Bordeaux, Nouvelle-Aquitaine, France",
@@ -194,6 +203,15 @@
       "source": "Arbeitnow"
     },
     {
+      "title": "Automation Engineer / SPS-Programmierer",
+      "org": "Synovolt AG",
+      "location": "Thun",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Electrical Distribution Engineer",
       "org": "Proxima Fusion GmbH",
       "location": "Zurich",
@@ -201,44 +219,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/electrical-distribution-engineer-zurich-296256",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
-      "org": "Veratron AG",
-      "location": "R\u00fcthi, Sankt Gallen, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Specialist Solutions Architect",
-      "org": "databricks",
-      "location": "Z\u00fcrich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/databricks/sr-specialist-solutions-architect-zurich-55456",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-462598",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Field Engineer (Pre-Sales/Forward Deployed)",
-      "org": "Cognite",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/172450-senior-field-engineer-pre-sales-forward-deployed-2",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
