@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:31:14.595279+00:00",
+  "generated_at": "2026-12-29T14:38:27.055684+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -83,7 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Intern \u2013 Automation, AI & Data Analytics (w/m/d)",
+      "org": "Enpal",
+      "location": "Berlin",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -176,6 +186,24 @@
       "source": "Remotive"
     },
     {
+      "title": "Manufacturing & Quality Engineer \u2013 AI & Automation (m/w/d)",
+      "org": "Probatix Health GmbH",
+      "location": "Berlin",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/manufacturing-quality-engineer-ai-automation-berlin-94158",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "SPS Programmierer",
+      "org": "EHATEC GmbH",
+      "location": "Bad Friedrichshall",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
       "title": "Business Automation & AI Manager (all genders)",
       "org": "Foodji GmbH",
       "location": "M\u00fcnchen, Bayern, Deutschland",
@@ -185,38 +213,11 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "IT Business Process Engineer - Aviation",
-      "org": "OnTarget Communications",
-      "location": "Bordeaux, Nouvelle-Aquitaine, France",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/it-business-process-engineer-aviation-bordeaux-359321",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Manager, Field Engineering France",
-      "org": "databricks",
-      "location": "Paris",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/manager-field-engineering-france-paris-202930",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
       "title": "Automation Engineer / SPS-Programmierer",
       "org": "Synovolt AG",
       "location": "Thun",
       "type": "On-site",
       "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Distribution Engineer",
-      "org": "Proxima Fusion GmbH",
-      "location": "Zurich",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/electrical-distribution-engineer-zurich-296256",
       "tag": "Job",
       "source": "Arbeitnow"
     },
