@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:10:07.391270+00:00",
+  "generated_at": "2026-12-30T13:44:53.831624+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -176,38 +176,29 @@
       "source": "Remotive"
     },
     {
-      "title": "Electronics Test Engineer (m/f/d)",
-      "org": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "title": "Ingenieur/Ingenieurin im Fachbereich Robotik und Applikationen (m/w/d)",
+      "org": "robominds GmbH",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
+      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/ingenieur-ingenieurin-im-fachbereich-robotik-und-applikationen-munich-174044",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
-      "org": "NOVAPAC Verpackungsmaschinen GmbH",
-      "location": "Wangen im Allg\u00e4u",
+      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+      "org": "Exotec",
+      "location": "Ajaccio, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Manufacturing & Quality Engineer \u2013 AI & Automation (m/w/d)",
-      "org": "Probatix Health GmbH",
-      "location": "Berlin",
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "org": "Exotec",
+      "location": "Lille, France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/manufacturing-quality-engineer-ai-automation-berlin-94158",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "SPS Programmierer",
-      "org": "EHATEC GmbH",
-      "location": "Bad Friedrichshall",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-372766",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -228,17 +219,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Sr. Supplier NPI & Industrialization Engineer, Electrical (PCB/PCBA)",
-      "org": "Reliable Robotics Corporation",
-      "location": "USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/173191-sr-supplier-npi-industrialization-engineer-electrical-pcb-pcba",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
