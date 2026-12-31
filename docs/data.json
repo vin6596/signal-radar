@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:57:26.092528+00:00",
+  "generated_at": "2026-12-31T23:12:43.973750+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -56,11 +56,11 @@
       "source": "Devpost"
     },
     {
-      "title": "Zyrelyx Global AI Hackathon",
+      "title": "Syntax Hacks 2026",
       "org": "Devpost",
       "location": "Online",
-      "type": "Machine Learning/AI",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "type": "Open Ended",
+      "url": "https://syntax-hacks-2026.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -74,11 +74,11 @@
       "source": "Devpost"
     },
     {
-      "title": "Syntax Hacks 2026",
+      "title": "Learn AR with SPECS",
       "org": "Devpost",
       "location": "Online",
-      "type": "Open Ended",
-      "url": "https://syntax-hacks-2026.devpost.com/",
+      "type": "AR/VR",
+      "url": "https://learn-specs.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     }
@@ -90,15 +90,6 @@
       "location": "Delft",
       "type": "On-site",
       "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Performance Marketing & AI Automation Intern",
-      "org": "Creative Clicks B.V.",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
       "tag": "Internship",
       "source": "Arbeitnow"
     }
@@ -186,38 +177,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
-      "org": "Rosental Organics GmbH",
-      "location": "Berlin, Berlin, Deutschland",
+      "title": "KI-Entwickler & Automation Engineer (m/w/d)",
+      "org": "NXTGEN Athlete GmbH",
+      "location": "Frankfurt am Main",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-crm-manager-klaviyo-automation-e-mail-marketing-manager-berlin-349872",
+      "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior AI & Automation Operations Manager (m/w/d)",
-      "org": "Rosental Organics GmbH",
-      "location": "Berlin, Berlin, Deutschland",
+      "title": "Marketing Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-ai-automation-operations-manager-berlin-105119",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-25533",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Power Systems Engineer",
-      "org": "Hypersonica",
-      "location": "Munich",
+      "title": "AI Automation Engineer",
+      "org": "Privateequityinsights",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-power-systems-engineer-munich-58024",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-272500",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Automation & Industrialization Director",
-      "org": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "\u00eele-de-France",
+      "title": "Lead Mechatronics and Systems Engineer - Preclinical Research",
+      "org": "Netholabs",
+      "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/automation-industrialization-director-ile-de-france-324614",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/netholabs/lead-mechatronics-and-systems-engineer-preclinical-research-london-152675",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Lead Product Engineer - Electronic Control Systems",
+      "org": "OnTarget Communications",
+      "location": "Toomebridge, Northern Ireland, United Kingdom",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Post-doctorante ou Post-doctorant en transmission et d\u00e9tection sur fibres \u00e0 c\u0153urs creux - CDD de 18 mois",
+      "org": "Institut Mines-T\u00e9l\u00e9com",
+      "location": "Palaiseau, \u00cele-de-France, France",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-ou-post-doctorant-en-transmission-et-detection-sur-fibres-a-coeurs-creux-cdd-de-18-mois-palaiseau-87359",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -227,24 +236,6 @@
       "location": "Altendorf, Schwyz, Schweiz",
       "type": "On-site",
       "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-346335",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Elektroplaner/Hardware Engineer Automation 80-100% (m/w/x)",
-      "org": "Autexis AG",
-      "location": "Lenzburg, Aargau, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/elektroplaner-hardware-engineer-automation-80-100-lenzburg-130306",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
-      "org": "Autexis AG",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
       "tag": "Job",
       "source": "Arbeitnow"
     },
