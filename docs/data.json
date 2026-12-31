@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:44:53.831624+00:00",
+  "generated_at": "2026-12-31T00:10:47.841279+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -83,7 +83,17 @@
       "source": "Devpost"
     }
   ],
-  "internships": [],
+  "internships": [
+    {
+      "title": "Performance Marketing & AI Automation Intern",
+      "org": "Creative Clicks B.V.",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    }
+  ],
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -176,11 +186,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Ingenieur/Ingenieurin im Fachbereich Robotik und Applikationen (m/w/d)",
-      "org": "robominds GmbH",
-      "location": "Munich",
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/ingenieur-ingenieurin-im-fachbereich-robotik-und-applikationen-munich-174044",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Founding Robotics Engineer - Manipulation",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Founding Robotics Engineer - Simulation / RL",
+      "org": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Marketing Automation Engineer",
+      "org": "Unitedmedia",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-278191",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "AI Automation Engineer",
+      "org": "Unitedmedia",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/ai-automation-engineer-london-22479",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Electrical Engineer - Wiring & Assembly",
+      "org": "Oxa",
+      "location": "Oxford",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oxa/electrical-engineer-wiring-assembly-oxford-167442",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -194,20 +249,29 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "org": "Exotec",
-      "location": "Lille, France",
+      "title": "Elektroplaner/Hardware Engineer Automation 80-100% (m/w/x)",
+      "org": "Autexis AG",
+      "location": "Lenzburg, Aargau, Schweiz",
       "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-372766",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/elektroplaner-hardware-engineer-automation-80-100-lenzburg-130306",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Automation Engineer / SPS-Programmierer",
-      "org": "Synovolt AG",
-      "location": "Thun",
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "org": "Autexis AG",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Controls Engineer",
+      "org": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-341363",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -219,6 +283,28 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
       "tag": "Job",
       "source": "Arbeitnow"
+    },
+    {
+      "title": "Cloud Field Engineering Manager",
+      "org": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/173570-cloud-field-engineering-manager",
+      "tag": "Job",
+      "source": "Jobicy"
+    },
+    {
+      "title": "Cloud Field Engineer",
+      "org": "Canonical",
+      "location": "Anywhere",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+      "tag": "Job",
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
