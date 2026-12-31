@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:10:47.841279+00:00",
+  "generated_at": "2026-12-31T13:57:26.092528+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -84,6 +84,15 @@
     }
   ],
   "internships": [
+    {
+      "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
+      "org": "Fiducial",
+      "location": "Delft",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
+      "tag": "Internship",
+      "source": "Arbeitnow"
+    },
     {
       "title": "Performance Marketing & AI Automation Intern",
       "org": "Creative Clicks B.V.",
@@ -177,74 +186,47 @@
       "source": "Remotive"
     },
     {
-      "title": "Full-Stack Developer",
-      "org": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "type": "contract",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "tag": "Job",
-      "source": "Remotive"
-    },
-    {
-      "title": "Founding Robotics Engineer - Navigation and Safety",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
+      "org": "Rosental Organics GmbH",
+      "location": "Berlin, Berlin, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-crm-manager-klaviyo-automation-e-mail-marketing-manager-berlin-349872",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Founding Robotics Engineer - Manipulation",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "Senior AI & Automation Operations Manager (m/w/d)",
+      "org": "Rosental Organics GmbH",
+      "location": "Berlin, Berlin, Deutschland",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-ai-automation-operations-manager-berlin-105119",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Founding Robotics Engineer - Simulation / RL",
-      "org": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "title": "Senior Power Systems Engineer",
+      "org": "Hypersonica",
+      "location": "Munich",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-power-systems-engineer-munich-58024",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "Marketing Automation Engineer",
-      "org": "Unitedmedia",
-      "location": "London",
+      "title": "Automation & Industrialization Director",
+      "org": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "\u00eele-de-France",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-278191",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/automation-industrialization-director-ile-de-france-324614",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Automation Engineer",
-      "org": "Unitedmedia",
-      "location": "London",
+      "title": "Field Engineer (m/w/x)",
+      "org": "Rotzinger Group",
+      "location": "Altendorf, Schwyz, Schweiz",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/ai-automation-engineer-london-22479",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Electrical Engineer - Wiring & Assembly",
-      "org": "Oxa",
-      "location": "Oxford",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/oxa/electrical-engineer-wiring-assembly-oxford-167442",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
-      "org": "Exotec",
-      "location": "Ajaccio, France",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-346335",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -265,46 +247,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
       "tag": "Job",
       "source": "Arbeitnow"
-    },
-    {
-      "title": "Senior Controls Engineer",
-      "org": "AMF Bakery Systems B.V.",
-      "location": "Gorinchem, Zuid-Holland, Nederland",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-341363",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Product Manager \u2013 Optical Control System (D/F/M)",
-      "org": "Qphox",
-      "location": "Delft",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Cloud Field Engineering Manager",
-      "org": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/173570-cloud-field-engineering-manager",
-      "tag": "Job",
-      "source": "Jobicy"
-    },
-    {
-      "title": "Cloud Field Engineer",
-      "org": "Canonical",
-      "location": "Anywhere",
-      "type": [
-        "Full-Time"
-      ],
-      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
-      "tag": "Job",
-      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
