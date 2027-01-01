@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:35:44.946230+00:00",
+  "generated_at": "2027-01-01T23:17:30.342203+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -167,20 +167,56 @@
       "source": "Remotive"
     },
     {
-      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
-      "org": "VanSprint GmbH",
-      "location": "Darmstadt",
+      "title": "Prozessingenieur (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Dresden",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-406178",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
-      "title": "AI Automation Engineer (m/w/d)",
-      "org": "VanSprint GmbH",
-      "location": "Darmstadt",
+      "title": "Prozessingenieur (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Pfaffenhofen an der Ilm",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-458583",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "org": "MY Humancapital GmbH",
+      "location": "Munich",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-79835",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior QA Manager Automation & AI - Fully Remote",
+      "org": "SOFTGAMES",
+      "location": "Remote job",
+      "type": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Senior Account Executive - UK&I",
+      "org": "nice",
+      "location": "Remote",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Automation Engineer",
+      "org": "Isembard",
+      "location": "London",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -190,15 +226,6 @@
       "location": "London",
       "type": "On-site",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "AI Automation Engineer",
-      "org": "Hrtechx",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-272022",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -221,13 +248,15 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Field Engineer (m/w/x)",
-      "org": "Rotzinger Group",
-      "location": "Altendorf, Schwyz, Schweiz",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-346335",
+      "title": "Senior Power System Engineer \u2013 AI Grid Studies",
+      "org": "GridUnity",
+      "location": "USA",
+      "type": [
+        "Full-Time"
+      ],
+      "url": "https://jobicy.com/jobs/174350-senior-power-system-engineer-ai-grid-studies",
       "tag": "Job",
-      "source": "Arbeitnow"
+      "source": "Jobicy"
     },
     {
       "title": "Search: Electrical / Automation / Oil & Gas roles",
