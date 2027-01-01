@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:12:43.973750+00:00",
+  "generated_at": "2027-01-01T14:35:44.946230+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -83,17 +83,7 @@
       "source": "Devpost"
     }
   ],
-  "internships": [
-    {
-      "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
-      "org": "Fiducial",
-      "location": "Delft",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-      "tag": "Internship",
-      "source": "Arbeitnow"
-    }
-  ],
+  "internships": [],
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -177,47 +167,38 @@
       "source": "Remotive"
     },
     {
-      "title": "KI-Entwickler & Automation Engineer (m/w/d)",
-      "org": "NXTGEN Athlete GmbH",
-      "location": "Frankfurt am Main",
+      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
+      "org": "VanSprint GmbH",
+      "location": "Darmstadt",
       "type": "On-site",
-      "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "AI Automation Engineer (m/w/d)",
+      "org": "VanSprint GmbH",
+      "location": "Darmstadt",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
       "title": "Marketing Automation Engineer",
-      "org": "Privateequityinsights",
+      "org": "Hrtechx",
       "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-25533",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
       "tag": "Job",
       "source": "Arbeitnow"
     },
     {
       "title": "AI Automation Engineer",
-      "org": "Privateequityinsights",
+      "org": "Hrtechx",
       "location": "London",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-272500",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Mechatronics and Systems Engineer - Preclinical Research",
-      "org": "Netholabs",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/netholabs/lead-mechatronics-and-systems-engineer-preclinical-research-london-152675",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Lead Product Engineer - Electronic Control Systems",
-      "org": "OnTarget Communications",
-      "location": "Toomebridge, Northern Ireland, United Kingdom",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-272022",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -227,6 +208,15 @@
       "location": "Palaiseau, \u00cele-de-France, France",
       "type": "On-site",
       "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-ou-post-doctorant-en-transmission-et-detection-sur-fibres-a-coeurs-creux-cdd-de-18-mois-palaiseau-87359",
+      "tag": "Job",
+      "source": "Arbeitnow"
+    },
+    {
+      "title": "Robotics Software Engineer \u2013 Perception & Autonomy",
+      "org": "Kestling",
+      "location": "F\u00fcllinsdorf",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
       "tag": "Job",
       "source": "Arbeitnow"
     },
