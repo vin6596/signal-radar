@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:17:30.342203+00:00",
+  "generated_at": "2027-01-02T13:07:13.142296+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -194,11 +194,11 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior QA Manager Automation & AI - Fully Remote",
-      "org": "SOFTGAMES",
-      "location": "Remote job",
-      "type": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "title": "Senior Operations & Automation Associate",
+      "org": "Nous",
+      "location": "Nous HQ",
+      "type": "On-site",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/senior-operations-automation-associate-london-294308",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -212,29 +212,11 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Automation Engineer",
-      "org": "Isembard",
-      "location": "London",
+      "title": "AI Automation Engineer",
+      "org": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
       "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Marketing Automation Engineer",
-      "org": "Hrtechx",
-      "location": "London",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
-      "tag": "Job",
-      "source": "Arbeitnow"
-    },
-    {
-      "title": "Post-doctorante ou Post-doctorant en transmission et d\u00e9tection sur fibres \u00e0 c\u0153urs creux - CDD de 18 mois",
-      "org": "Institut Mines-T\u00e9l\u00e9com",
-      "location": "Palaiseau, \u00cele-de-France, France",
-      "type": "On-site",
-      "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-ou-post-doctorant-en-transmission-et-detection-sur-fibres-a-coeurs-creux-cdd-de-18-mois-palaiseau-87359",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/ai-automation-engineer-paris-65324",
       "tag": "Job",
       "source": "Arbeitnow"
     },
@@ -248,13 +230,13 @@
       "source": "Arbeitnow"
     },
     {
-      "title": "Senior Power System Engineer \u2013 AI Grid Studies",
-      "org": "GridUnity",
+      "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+      "org": "Twilio",
       "location": "USA",
       "type": [
         "Full-Time"
       ],
-      "url": "https://jobicy.com/jobs/174350-senior-power-system-engineer-ai-grid-studies",
+      "url": "https://jobicy.com/jobs/174594-revops-business-automation-manager-ai-workflows-gtm-systems",
       "tag": "Job",
       "source": "Jobicy"
     },
